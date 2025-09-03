@@ -1,0 +1,56 @@
+body{
+    background-color: #c1edef;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#start{
+    font-family: roboto;
+   color: #ffffff;
+   background-color: #087e13;
+}
+#start:hover
+{
+    border: 3px solid  black
+}
+
+#stop{
+    font-family: roboto ;
+    color:#ffffff;
+    background-color: #7e1508;
+}
+#stop:hover
+{
+    border: 3px solid  black;
+}
+
+#pause{
+    font-family: roboto ;
+    color: #ffffff;
+    background-color: #fce77d;
+}
+#pause:hover
+{
+    border: 3px solid  black
+}
+
+
+
+#timer
+{
+    font-family: orbitron ;
+    color:#ffffff;
+}
+#timer:hover{
+    color:#fce77d;
+}
+
+.min{
+    color: #7e1508;
+    background-color: #cb7e0f;
+    border-radius: 5px;
+    padding: 5px;
+}
